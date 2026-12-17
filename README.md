@@ -1,61 +1,48 @@
 # KasirKu Offline
 
-**KasirKu Offline** is an offline-first Point of Sale (POS) application designed for small businesses. It runs locally without requiring an active internet connection or an external backend server, keeping product catalogs, sales transactions, and receipt history stored directly on the device.
+**KasirKu Offline** is an offline-first Point of Sale (POS) application for small businesses. It manages products, sales transactions, and receipts without requiring an internet connection or external server.
 
 > [!NOTE]
-> This repository is the official public showcase for **KasirKu Offline**, featuring product information, key features, and project updates. It does **not** contain the private application source code.
+> This is the public showcase repository. The application source code is maintained separately in a private repository.
 
----
+## Features
 
-## Product Overview
-
-Small businesses and retail stalls often need a fast, reliable cashier system that continues working even without internet access. **KasirKu Offline** provides a clean, responsive cashier interface focused on everyday point-of-sale operations: managing products, processing cash transactions, printing receipts, and reviewing past sales—all stored locally on the device.
-
----
-
-## Key Features
-
-- **Product Management** — Manage product items and pricing stored locally for quick lookup during checkout.
-- **Sales Transactions** — Fast cart and checkout workflow with cash payment calculation and automatic change computation.
-- **Transaction History** — Browse and search past transactions by invoice number or date, with historical item/price snapshots and receipt reprinting.
-- **Receipt Printing** — Built-in receipt preview and printing supporting standard **80mm** and **58mm** thermal paper formats, regular printers, and **Save as PDF** via browser print.
-- **Offline-First Storage** — All store settings, products, transactions, and line items are persisted locally in **IndexedDB** with no external server or CDN dependency.
-
----
-
-## Screenshots
-
-_Screenshots of KasirKu Offline are not yet published in this repository and will be added here when available._
-
----
+- **Product Management** — Manage products and prices.
+- **Sales Transactions** — Process cash payments and calculate change.
+- **Transaction History** — View, search, and reprint previous receipts.
+- **Receipt Printing** — Support 58mm and 80mm thermal printers, standard printers, and PDF export.
+- **Offline Storage** — Store application data locally using IndexedDB.
 
 ## Technology
 
-- **HTML** — Single-page application structure and UI layout
-- **CSS** — Responsive styling and dedicated `@media print` receipt formatting (58mm & 80mm thermal / A4 / PDF)
-- **JavaScript** — Application logic, cart state, receipt rendering, and local data operations
-- **IndexedDB** — Client-side offline database (`KasirKuDB`) for products, transactions, transaction items, and store settings
-- **Capacitor** — Native runtime bridge (`@capacitor/core`, `@capacitor/android`) for packaging the web app for Android
-
----
+- HTML
+- CSS
+- JavaScript
+- IndexedDB
+- Capacitor
 
 ## Platform
 
-- **Browser** — Runs directly in modern web browsers as an offline-first web application.
-- **Android** — Configured with Capacitor (`@capacitor/android`) to package the web application for Android devices.
+- Web Browser
+- Android (Capacitor)
 
----
+## Screenshots
+
+<img width="1366" height="649" alt="Screenshot 2026-12-17 094650" src="https://github.com/user-attachments/assets/2f47f999-2e28-43e7-b61c-440113a746f1" /> <img width="1366" height="645" alt="Screenshot 2026-12-17 094250" src="https://github.com/user-attachments/assets/732792ba-597b-43d7-9ee3-ca2b7f16f732" /> <img width="1363" height="646" alt="Screenshot 2026-12-17 094317" src="https://github.com/user-attachments/assets/4833829a-d6cb-477d-bd91-3069a755b874" />
+<img width="1366" height="646" alt="Screenshot 2026-12-17 094352" src="https://github.com/user-attachments/assets/9742dbeb-707a-4ce4-9b96-9fb81e2bf5b3" />
+<img width="1366" height="645" alt="Screenshot 2026-12-17 094430" src="https://github.com/user-attachments/assets/0987011e-4794-466e-aa14-4511f2838bb6" />
+
+
+
 
 ## Project Status
 
 **Active Development**
 
-Core point-of-sale functionality—including local IndexedDB storage, product management, sales checkout, transaction history search, and receipt printing/reprinting (80mm & 58mm thermal formats, standard print, and PDF export)—is implemented, alongside Capacitor configuration for Android packaging.
-
----
+Core cashier features and receipt printing have been implemented. Android development is ongoing.
 
 ## Contact
 
-For questions, feedback, or product inquiries, please open an issue in this repository:
+For questions or product inquiries, open an issue:
 
-- **GitHub Issues:** [https://github.com/Jerrengineer/kasirku-showcase/issues](https://github.com/Jerrengineer/kasirku-showcase/issues)
+[GitHub Issues](https://github.com/Jerrengineer/kasirku-showcase/issues)
